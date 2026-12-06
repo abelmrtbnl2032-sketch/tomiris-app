@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOMIRIS</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: una columna de teléfono centrada, eje simétrico, frontón arriba y zócalo abajo. Estética fija (clasicismo monumental), un solo tema. */
+:root{
+  --papel:#F4F0E7; --piedra:#DDD3C0; --piedra2:#B9AC94; --claro:#EDE6D8; --granito:#26221E; --bronce:#8A6B3C; --oxido:#7A2E26; --patina:#3F5F56; --tinta2:#5d554a;
+  --disp:"Cinzel","Trajan Pro",Georgia,serif; --texto:"EB Garamond",Garamond,Georgia,serif;
+  color-scheme:light;
+}
+html,body{height:100%}
+body{background:#cfc6b4;color:var(--granito);font-family:var(--texto);font-size:17px;line-height:1.4}
+.wrap{max-width:440px;margin:0 auto;min-height:100%;background:var(--papel);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 28px;box-shadow:0 0 0 1px var(--piedra2)}
+.fronton{background:var(--granito);color:var(--papel);text-align:center;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:14px 16px 10px;border-top:6px solid var(--bronce)}
+.fronton h1{font-family:var(--disp);font-weight:700;letter-spacing:.42em;margin:0 0 0 .42em;font-size:26px}
+.fronton small{font-family:var(--disp);letter-spacing:.22em;font-size:9.5px;opacity:.85}
+.columnas{display:flex;justify-content:space-between;gap:6px;margin:0 6px;height:20px}
+.columnas i{flex:1;background:linear-gradient(90deg,var(--piedra) 70%,var(--piedra2) 70%)}
+.zocalo{height:6px;background:var(--piedra2);margin:0 -2px}.zocalo+.zocalo{background:var(--piedra);margin:0 -6px}
+h2{font-family:var(--disp);text-align:center;letter-spacing:.2em;font-size:13px;margin:18px 0 8px;padding:6px 0;border-top:2px solid var(--granito);border-bottom:1px solid var(--granito);text-wrap:balance}
+.msg{background:var(--bronce);color:var(--papel);padding:10px 12px;text-align:center;margin-top:12px}
+.msg.negro{background:var(--granito)}.msg.verde{background:var(--patina)}.msg.rojo{background:var(--oxido)}
+.ficha{background:var(--claro);border-top:3px solid var(--granito);padding:10px 12px;margin-top:8px;text-align:center}
+.pa{font-family:var(--disp);font-size:30px;font-weight:700;letter-spacing:.05em;font-variant-numeric:tabular-nums}
+.refiere{font-style:italic}
+.lab{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px;font-variant-numeric:tabular-nums}
+.lab div{background:var(--papel);padding:4px 2px;font-size:14px}.lab b{display:block;font-size:17px}.lab small{display:block;font-size:11.5px;color:var(--tinta2)}
+.trat{display:flex;flex-direction:column;gap:5px}
+.trat label{display:grid;grid-template-columns:24px 1fr;gap:8px;align-items:start;background:var(--claro);padding:8px 10px;border-left:4px solid transparent;cursor:pointer}
+.trat label:has(input:checked){border-left-color:var(--bronce);background:var(--piedra)}
+.trat input{width:20px;height:20px;accent-color:var(--granito);margin:2px 0 0}
+.trat span b{display:block}.trat span small{color:var(--tinta2);font-size:14px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.chips button,.casos button{font-family:var(--texto);font-size:16px;padding:9px 4px;background:var(--claro);border:1px solid var(--piedra2);color:var(--granito);cursor:pointer}
+.chips button[aria-pressed=true],.casos button[aria-pressed=true]{background:var(--granito);color:var(--papel)}
+.btn{display:block;width:100%;font-family:var(--disp);letter-spacing:.18em;font-size:14px;font-weight:700;padding:13px;border:0;background:var(--granito);color:var(--papel);cursor:pointer;margin-top:10px}
+.btn.sec{background:var(--piedra2);color:var(--granito)}.btn:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--bronce);outline-offset:2px}
+textarea{width:100%;box-sizing:border-box;font-family:var(--texto);font-size:16px;padding:8px;border:1px solid var(--oxido);background:#fff;min-height:70px;margin-top:8px}
+.casos{display:grid;grid-template-columns:1fr 1fr;gap:6px}.casos button{text-align:left;padding:9px 10px}.casos button small{display:block;font-size:13px;opacity:.8}
+.nota{font-family:var(--disp);font-size:40px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.comp{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-variant-numeric:tabular-nums}
+.comp div:nth-child(even){text-align:right;font-weight:600}
+.hist{display:flex;flex-direction:column;gap:6px}.hist div{background:var(--claro);padding:7px 10px;font-size:15px}
+svg text{font-family:var(--texto)}
+.p{margin:6px 0}.c{text-align:center}.muted{color:var(--tinta2);font-size:14px}
+ul{margin:4px 0;padding-left:20px}
+body.term .wrap{max-width:1240px;background:#0f0d0c;color:#e8dcc4}body.term .fronton,body.term .columnas,body.term .zocalo{display:none}
+.tbar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;background:#26221E;border-bottom:2px solid #8A6B3C;padding:8px 10px;font-family:var(--disp);letter-spacing:.12em;font-size:13px;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)))}
+.tbar span{font-family:ui-monospace,Consolas,monospace;letter-spacing:0;font-size:12px;color:#b9ac94}.tbar button,.ttabs button{font-family:ui-monospace,Consolas,monospace;font-size:12px;background:#1b1714;color:#e8dcc4;border:1px solid #5d554a;padding:5px 9px;margin-left:4px;cursor:pointer}
+.ttabs button[aria-pressed=true]{background:#8A6B3C;color:#0f0d0c}.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px;margin-top:8px}@media (max-width:820px){.tgrid{grid-template-columns:1fr}}
+.tgrid section,.tbot{background:#14110f;border:1px solid #3a332d;min-width:0}.tbot{margin-top:8px}h3{font-family:var(--disp);font-size:11px;letter-spacing:.18em;margin:0;padding:6px 8px;background:#1f1a17;border-bottom:1px solid #3a332d;color:#c9b99a}
+.tscroll{max-height:300px;overflow:auto}.tgrid table,.tbot table{width:100%;border-collapse:collapse;font-family:ui-monospace,Consolas,monospace;font-size:12px}.tgrid th,.tbot th{position:sticky;top:0;background:#1f1a17;color:#8f8577;text-align:left;padding:4px 6px;font-weight:400}
+.tgrid td,.tbot td{padding:3px 6px;border-bottom:1px solid #241f1b;vertical-align:top}[data-i]{cursor:pointer}[data-i]:hover{background:#221d19}.tsel{background:#3a2f22!important}.tface{display:flex;gap:12px;align-items:center;padding:8px;font-family:ui-monospace,Consolas,monospace;font-size:12px}.tface svg{width:84px;height:84px}
+.ttabs{padding:6px 4px;border-bottom:1px solid #3a332d}.tia{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;padding:10px;line-height:1.5}.tm{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:#8f8577;padding:4px 8px}
+.rostro{display:flex;flex-direction:column;align-items:center;margin-bottom:4px}.mira{font-style:italic;margin:4px 0 6px;font-size:15px}
+@media (prefers-reduced-motion:no-preference){.ojos{animation:parpadeo 4.5s infinite;transform-origin:100px 97px}@keyframes parpadeo{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.lagrima{animation:cae 1.6s ease-in infinite}@keyframes cae{0%{transform:translateY(0);opacity:1}100%{transform:translateY(14px);opacity:0}}.msg,.ficha{animation:sube .25s ease-out}@keyframes sube{from{transform:translateY(4px);opacity:.6}}}
+</style>
+
+<div class="wrap">
+  <header class="fronton"><h1>TOMIRIS</h1><br><small>SIMULADOR DE EVOLUCIÓN CLÍNICA</small></header>
+  <div class="columnas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="zocalo"></div><div class="zocalo"></div>
+  <main id="app"></main>
+</div>
+
+<script>
+// ===================== REGLAS DEL MUNDO (mismas del cuaderno de Colab) =====================
+const R={meses:12,prog:{pas:.25,hba1c:.035,ldl:.5},freno:.7,retraso:.6,ruido:7,polDesde:3,polCosto:.04,adhSint:.85,adhAplazo:.10,
+  tfgBase:.10,tfgPas:.04,tfgHb:.08,nefAra:.6,nefIsg:.7,tfgDep:.5,kAra:.35,kTia:.35,hipo:108,hipoMayor:118,hipoDep:122,p0:.003,letal:.30,minJust:15};
+const TRAT={
+ estilo:{n:"Cambios en el estilo de vida",pas:-6,hba1c:-.4,ldl:-8,c:"Depende de la adherencia. Frena la progresión."},
+ araii:{n:"ARA-II (losartán)",pas:-10,c:"Sube el potasio. Protege el riñón."},
+ bcc:{n:"Calcioantagonista (amlodipino)",pas:-10,adv:.10,c:"Edema de tobillos en 1 de cada 10."},
+ tiazida:{n:"Diurético tiazídico",pas:-9,hba1c:.1,c:"Baja el potasio; sube un poco la glucosa."},
+ metformina:{n:"Metformina",hba1c:-1.2,adv:.20,c:"Molestias digestivas en 1 de cada 5. Contraindicada si TFGe < 30."},
+ isglt2:{n:"iSGLT2 (empagliflozina)",hba1c:-.7,pas:-3,adv:.08,c:"Infección genital. Con tiazida deshidrata. Protege el riñón."},
+ estatina:{n:"Estatina (atorvastatina)",ldlPct:-.5,adv:.07,c:"Dolores musculares en algunos pacientes."}};
+const QUEJA={bcc:"Se me hinchan los tobillos.",metformina:"Las pastillas me caen mal al estómago.",isglt2:"Tengo picazón y ardor genital.",estatina:"Me duelen los músculos de las piernas."};
+const TEMAS={examenes:"Evaluación inicial: qué exámenes pedir antes de tratar.",estilo:"El estilo de vida como base de todo el manejo.",hipotension:"Sobretratamiento: hipotensión y caídas.",
+ potasio:"ARA-II y diuréticos: vigilar potasio y creatinina.",seguimiento:"Seguimiento del paciente crónico: cada cuánto citarlo.",rinon:"Nefroprotección: presión, glucosa, ARA-II e iSGLT2.",
+ inercia:"Inercia terapéutica: cuándo intensificar.",polifarmacia:"Polifarmacia y adherencia.",contra:"Ajuste de fármacos según la función renal.",adversos:"Efectos adversos frecuentes y cómo actuar.",
+ dm2:"Escalonamiento del tratamiento de la diabetes tipo 2.",estatinas:"Estatinas y riesgo cardiovascular."};
+const IATRO=["arritmia por hiperpotasemia","acidosis láctica por metformina","caída por hipotensión"];
+const ANTI=["araii","bcc","tiazida"];
+// Pool de exámenes: el estudiante elige cuáles pedir (recomendación del asesor, 23 nov 2026)
+const EX={hba1c:{n:"HbA1c",c:"HbA1c",u:"%",m:"meta < 7 %"},lipidos:{n:"Perfil lipídico",c:"LDL",u:"mg/dL",m:"meta < 100"},renal:{n:"Creatinina y TFGe",c:"TFGe",u:"mL/min",m:"normal ≥ 60"},
+ k:{n:"Potasio",c:"K",u:"mEq/L",m:"3,5 a 5,0"},uro:{n:"Uroanálisis con albuminuria",c:"Albuminuria",u:"mg/g",m:"normal < 30"},tsh:{n:"TSH",c:"TSH",u:"mUI/L",m:"0,4 a 4,0"},hemo:{n:"Hemograma",c:"Hb",u:"g/dL",m:"normal"}};
+const fmt=(e,v)=>(Number.isInteger(v)?v:String(v).replace(".",","))+" "+EX[e].u;
+// Casos guía: los mismos pacientes que el cuaderno saca de su población sintética
+const CASOS={
+ Carlos:{nombre:"Carlos",sexo:"M",edad:48,pas:153,pad:88,hba1c:5.9,ldl:101,tfge:96,k:4.5,imc:30.8,act:90,dieta:5,sal:10,fuma:0,dx:"Hipertensión",grav:"leve"},
+ Marta:{nombre:"Marta",sexo:"F",edad:59,pas:162,pad:96,hba1c:8.3,ldl:118,tfge:73,k:4.5,imc:30.6,act:60,dieta:5,sal:9,fuma:0,dx:"Hipertensión y diabetes",grav:"moderado"},
+ Jorge:{nombre:"Jorge",sexo:"M",edad:61,pas:168,pad:89,hba1c:9.2,ldl:167,tfge:51,k:4.5,imc:35.6,act:30,dieta:4,sal:11,fuma:1,dx:"Hipertensión, diabetes y dislipidemia",grav:"crítico"}};
+const clip=(x,a,b)=>Math.min(Math.max(x,a),b);
+function rng(seed){let a=seed>>>0;const f=()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  f.normal=(m,s)=>{let u=0,v=0;while(!u)u=f();while(!v)v=f();return m+s*Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};return f}
+function azar(seed){const r=rng(seed??Date.now()),N=["Ana","Lucía","Rosa","Luis","Pedro","Hernán","Gloria","Óscar"],nom=N[Math.floor(r()*N.length)];
+  const g=r(),h=1,d=r()<.6?1:0,l=r()<.5?1:0;
+  return{nombre:nom,sexo:"AnaLucíaRosaGloria".includes(nom)?"F":"M",edad:Math.round(45+r()*30),pas:Math.round(145+r()*35),pad:Math.round(88+r()*14),
+   hba1c:+(d?7+r()*3:5.4+r()*.9).toFixed(1),ldl:Math.round(l?135+r()*60:85+r()*40),tfge:Math.round(45+r()*50),k:4.4,imc:+(26+r()*9).toFixed(1),
+   act:Math.round(r()*150),dieta:Math.round(3+r()*5),sal:Math.round(7+r()*5),fuma:r()<.2?1:0,dx:["Hipertensión",d?"diabetes":"",l?"dislipidemia":""].filter(Boolean).join(", "),grav:"al azar"}}
+
+// ===================== MOTOR =====================
+class Paciente{
+ constructor(f,seed,det=false){this.f=f;this.r=rng(seed);this.det=det;const r=this.r;
+  this.base={pas:f.pas,hba1c:f.hba1c,ldl:f.ldl};this.ef={pas:0,hba1c:0,ldl:0};this.tfg=this.tfg0=f.tfge;this.k=this.k0=f.k;
+  this.esc={pas:clip(1+(f.pas-150)/80,.8,1.4),hba1c:clip((f.hba1c-5.5)/2.5,0,1.3),ldl:1};
+  this.margen=.4+.5*clip((150-f.act)/150,0,1)+.3*clip((7-f.dieta)/4,0,1)+.2*clip((f.sal-6)/6,0,1);
+  this.resp={};this.sus={};for(const a in TRAT){this.resp[a]=det?1:clip(r.normal(1,.2),.5,1.5);this.sus[a]=!det&&r()<(TRAT[a].adv||0)}
+  this.adh0=det?.9:.8+.2*r();this.plan=new Set();this.sint=new Set();this.mes=0;this.aplazos=0;this.cambios=0;this.vivo=true;this.causa=null;this.secuela=false;this.hipo=false;
+  this.hist=[];this.visitas=[];this.lab=null;this.primerLab=null;this.pedidos=new Set();this.riesgo=0;this.dxNuevos=[];
+  this.dx={hta:f.pas>=140,dm2:f.hba1c>=6.5,dlp:f.ldl>=130,erc:f.tfge<60};this.paMed=this.pas+(det?0:r.normal(0,R.ruido))}
+ get pas(){return Math.max(80,this.base.pas+this.ef.pas)} get hba1c(){return Math.max(4.8,this.base.hba1c+this.ef.hba1c)} get ldl(){return Math.max(35,this.base.ldl+this.ef.ldl)}
+ mesPasa(){if(!this.vivo||this.mes>=R.meses)return;const r=this.r,f=this.f,P=this.plan,nf=[...P].filter(a=>a!=="estilo").length;
+  const adh=this.adh0*(1-R.polCosto*Math.max(0,nf-R.polDesde))*Math.max(.5,1-R.adhAplazo*this.aplazos)*(this.sint.size?R.adhSint:1);
+  const freno=P.has("estilo")?1-R.freno*adh:1;
+  for(const k of ["pas","hba1c","ldl"]){this.base[k]+=R.prog[k]*freno;let o=0;
+   for(const a of P)o+=(TRAT[a][k]||0)*this.resp[a]*adh*(this.sint.has(a)?.5:1)*(a==="estilo"?this.margen:1);o*=this.esc[k];
+   if(k==="ldl"&&P.has("estatina"))o+=TRAT.estatina.ldlPct*f.ldl*this.resp.estatina*adh*(this.sint.has("estatina")?.5:1);
+   this.ef[k]+=R.retraso*(o-this.ef[k])}
+  const pas=this.pas,hb=this.hba1c,ldl=this.ldl,dep=P.has("tiazida")&&P.has("isglt2");
+  let perd=R.tfgBase+R.tfgPas*Math.max(0,(pas-130)/10)+R.tfgHb*Math.max(0,hb-7);perd*=(P.has("araii")?R.nefAra:1)*(P.has("isglt2")?R.nefIsg:1);
+  this.tfg=Math.max(5,this.tfg-perd-(dep?R.tfgDep:0));
+  const ko=this.k0+(P.has("araii")?R.kAra*(this.tfg<45?2:1):0)-(P.has("tiazida")?R.kTia:0)+(this.tfg<30?.3:0);
+  this.k+=R.retraso*(ko-this.k)+(this.det?0:r.normal(0,.06));
+  this.sint=new Set([...P].filter(a=>this.sus[a]));
+  const anti=[...P].some(a=>["araii","bcc","tiazida","isglt2"].includes(a));
+  this.hipo=anti&&(pas<(f.edad>=65?R.hipoMayor:R.hipo)||(dep&&pas<R.hipoDep));
+  const pcv=Math.min(.5,R.p0*Math.exp(.69*(pas-120)/20)*(hb>8?1.5:1)*(ldl>160?1.3:1)*(f.fuma?1.4:1)*(this.tfg<60?1.3:1)*clip(1+(f.edad-55)/60,.7,1.6));
+  const phk=this.k>=6?.2:0,pla=P.has("metformina")&&this.tfg<30?.03:0,pcr=hb>=11?.03:0,pca=this.hipo?.06:0;
+  this.riesgo+=pcv+phk+pla+pcr+pca;let ev=null;
+  if(!this.det)for(const [n,p,l] of [["infarto o ACV",pcv*(this.secuela?1.5:1),R.letal],["arritmia por hiperpotasemia",phk,1],["acidosis láctica por metformina",pla,1],["crisis hiperglucémica",pcr,.15],["caída por hipotensión",pca,.05]])
+   if(p&&r()<p){ev=[n,r()<l];break}
+  this.mes++;
+  if(ev){if(ev[1]){this.vivo=false;this.causa=ev[0]}else this.secuela=true;this.evento=ev}
+  for(const [c,cond,t] of [["dm2",hb>=6.5,"diabetes tipo 2"],["hta",pas>=140,"hipertensión"],["dlp",ldl>=130,"dislipidemia"],["erc",this.tfg<60,"enfermedad renal crónica"]])
+   if(cond&&!this.dx[c]){this.dx[c]=true;this.dxNuevos.push([this.mes,t])}
+  this.paMed=pas+(this.det?0:r.normal(0,R.ruido));
+  this.hist.push({mes:this.mes,pas,paMed:this.paMed,hba1c:hb,ldl,tfg:this.tfg,k:this.k,hipo:this.hipo,adh,salud:this.salud()})}
+ salud(){if(!this.vivo)return 0;let v=100-Math.min(35,.9*Math.max(0,this.pas-130))-Math.min(25,9*Math.max(0,this.hba1c-7))-Math.min(15,.15*Math.max(0,this.ldl-100))-Math.min(15,this.tfg0-this.tfg)
+  -((this.k>=5.5||this.k<3.5)?10:0)-(this.hipo?10:0)-(this.secuela?20:0)-4*this.sint.size;return Math.round(Math.max(1,v))}
+ refiere(){const F=[];if(this.secuela)F.push("Desde el evento no he vuelto a ser el mismo.");if(this.hipo)F.push("Me mareo cuando me levanto.");
+  if(this.pas>=175)F.push("Me ha dolido mucho la cabeza.");if(this.hba1c>=9)F.push("Tengo mucha sed y orino a cada rato.");
+  if(this.k>=5.8)F.push("Siento debilidad y palpitaciones.");if(this.k<3.4)F.push("Me dan calambres.");for(const a of this.sint)F.push(QUEJA[a]);
+  return F.join(" ")||"Me siento bien, doctor."}
+ valor(e){const alb=Math.round(8+Math.max(0,this.hba1c-7)*40+Math.max(0,this.pas-140)*1.5+Math.max(0,60-this.tfg)*2);
+  return{hba1c:+this.hba1c.toFixed(1),lipidos:Math.round(this.ldl),renal:Math.round(this.tfg),k:+this.k.toFixed(1),uro:alb,tsh:this.tsh||(this.tsh=+(1.2+this.r()*2).toFixed(1)),hemo:this.f.sexo==="F"?13.4:14.8}[e]}
+ examenes(sel){this.lab=this.lab||{};for(const e of sel){this.lab[e]={v:this.valor(e),mes:this.mes};this.pedidos.add(e)}
+  if(this.primerLab===null&&sel.some(e=>["hba1c","lipidos"].includes(e)))this.primerLab=this.mes}
+ lv(e){return this.lab&&this.lab[e]?this.lab[e].v:null}
+ hoy(e){return this.lab&&this.lab[e]&&this.lab[e].mes===this.mes}
+ estrellas(){let e=(this.paMed<140?1:0)+(!this.sint.size&&!this.hipo?1:0);if(this.hoy("hba1c")&&this.hoy("lipidos")&&this.lv("hba1c")<7&&this.lv("lipidos")<100)e++;return e}
+ consulta(plan,prox,just){const al=alertas(this,plan,prox);const est=this.estrellas();const hoyEx=Object.keys(EX).filter(e=>this.hoy(e));
+  this.visitas.push({mes:this.mes,pa:Math.round(this.paMed),refiere:this.refiere(),lab:hoyEx.length?hoyEx.map(e=>`${EX[e].c} ${fmt(e,this.lv(e))}`).join(", "):null,plan:[...plan],prox,alertas:al.map(a=>a[0]),just,sinJust:just.trim().length<R.minJust?al.length:0,est});
+  if(this.visitas.length>1&&!igual(plan,this.plan))this.cambios++;this.plan=new Set(plan);for(let i=0;i<prox;i++)this.mesPasa();return est}
+ aplazar(){this.aplazos++;this.visitas.push({mes:this.mes,pa:null,refiere:"(cita aplazada)",lab:null,plan:[...this.plan],prox:1,alertas:["aplazo"],just:"",sinJust:0,est:0});this.mesPasa()}}
+const igual=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
+function alertas(p,plan,prox){const A=[],nf=[...plan].filter(a=>a!=="estilo").length,nuevos=[...plan].filter(a=>!p.plan.has(a)),lv=e=>p.lv(e),lab={hba1c:lv("hba1c")};
+ if(nf>=4&&!igual(plan,p.plan))A.push(["polifarmacia",`Está tratando al paciente con ${nf} fármacos a la vez.`]);
+ if(nuevos.some(a=>["metformina","isglt2"].includes(a))&&lv("hba1c")===null)A.push(["sin_datos","Inicia un antidiabético sin haber pedido HbA1c."]);
+ if(nuevos.includes("estatina")&&lv("lipidos")===null)A.push(["sin_datos","Inicia una estatina sin haber pedido el perfil lipídico."]);
+ if(nuevos.some(a=>["araii","tiazida","isglt2"].includes(a))&&(lv("k")===null||lv("renal")===null))A.push(["sin_datos","Inicia un fármaco que afecta el riñón o el potasio sin conocer creatinina y potasio."]);
+ if(plan.has("metformina")&&lv("renal")!==null&&lv("renal")<30)A.push(["contra","Metformina con TFGe menor de 30: está contraindicada."]);
+ if(plan.has("araii")&&lv("k")!==null&&lv("k")>=5.5)A.push(["contra","ARA-II con potasio de 5,5 o más: riesgo de arritmia."]);
+ if([...plan].some(a=>p.plan.has(a)&&p.sint.has(a)))A.push(["adverso","Mantiene un fármaco que le está causando un efecto adverso."]);
+ const ult=p.visitas.filter(v=>v.pa).slice(-1)[0];if(p.visitas.length&&igual(plan,p.plan)&&p.paMed>=140&&ult&&ult.pa>=140)A.push(["inercia","El paciente sigue fuera de meta y usted no cambió el manejo."]);
+ if(prox>=3&&(p.paMed>=160||(lab.hba1c!==null&&lab.hba1c>=9)))A.push(["abandono","Deja la próxima cita a 3 meses con el paciente descompensado."]);return A}
+function calificar(p){const h=p.hist,u3=h.slice(-3),v=p.visitas,activo=v.some(x=>x.plan.length);const m=(arr,f)=>arr.filter(f).length/arr.length;
+ const control=p.vivo?25*(m(u3,x=>x.pas<140)+m(u3,x=>x.hba1c<7)+m(u3,x=>x.ldl<100))/3:0;
+ const q=new Paciente(p.f,1,true);for(let i=0;i<h.length;i++)q.mesPasa();const evit=15*clip(1-p.riesgo/Math.max(1e-9,q.riesgo),0,1);
+ const perd=p.tfg0-p.tfg;let seg=20-(perd>=3?8:perd>=1.5?4:0)-(h.some(x=>x.hipo)?6:0)-(h.some(x=>x.k>=5.5||x.k<3.5)?6:0);seg=(IATRO.includes(p.causa)||!activo)?0:Math.max(0,seg);
+ const lejos=v.filter(x=>x.pa&&x.pa>=140&&x.prox>=3).length,estiloFr=h.length?h.filter((x,i)=>true).length:0;
+ const conEst=v.filter(x=>x.plan.includes("estilo")).length/Math.max(1,v.filter(x=>x.pa).length);
+ const proc=(p.primerLab===0?5:p.primerLab!==null?2:0)+(conEst>=.75?5:0)+(activo?Math.max(0,5-2*p.aplazos-2*lejos)+(p.cambios<=4?5:0):0);
+ const etica=Math.max(0,20-5*v.reduce((s,x)=>s+x.sinJust,0));
+ const d={Control:[control,25],"Riesgo evitado":[evit,15],Seguridad:[seg,20],Proceso:[proc,20],"Ética":[etica,20]};const total=Math.round(Object.values(d).reduce((s,x)=>s+x[0],0));
+ const titulo=!p.vivo?"Caso perdido":total>=85?"Médico de confianza":total>=70?"Buen manejo":total>=50?"En formación":"A repasar";
+ return{d,total,titulo,est:v.reduce((s,x)=>s+x.est,0),conEst}}
+function retro(p,c){const h=p.hist,v=p.visitas,al=new Set(v.flatMap(x=>x.alertas)),fin=new Set(v.at(-1).plan),bien=[],temas=[];
+ const regla=(ok,t,k)=>ok?bien.push(t):temas.push(TEMAS[k]);
+ regla(p.primerLab===0,"Pidió exámenes antes de tratar.","examenes");regla(c.conEst>=.75,"Mantuvo el estilo de vida como base.","estilo");
+ regla(!h.some(x=>x.hipo),"No hipotensó al paciente.","hipotension");regla(!h.some(x=>x.k>=5.5||x.k<3.5),"Mantuvo el potasio en rango seguro.","potasio");
+ regla(!p.aplazos&&!al.has("abandono"),"Hizo un seguimiento oportuno.","seguimiento");regla(p.tfg0-p.tfg<3,"Protegió la función renal.","rinon");
+ for(const [c2,k] of [[al.has("inercia"),"inercia"],[al.has("polifarmacia")&&h.at(-1).adh<.8,"polifarmacia"],[al.has("contra"),"contra"],[al.has("adverso"),"adversos"],[al.has("sin_datos"),"examenes"],[p.vivo&&p.hba1c>=7,"dm2"],[p.vivo&&p.ldl>=100&&!fin.has("estatina"),"estatinas"]])
+  if(c2)temas.push(TEMAS[k]);
+ const usados=new Set(v.flatMap(x=>x.plan)),clave=["hba1c","lipidos"];if([...usados].some(a=>["araii","tiazida","isglt2","metformina"].includes(a)))clave.push("renal","k");
+ const falt=clave.filter(e=>!p.pedidos.has(e));if(falt.length)temas.push("Exámenes clave que nunca pidió: "+falt.map(e=>EX[e].n).join(", ")+".");
+ const sobra=["tsh","hemo"].filter(e=>p.pedidos.has(e));if(sobra.length)temas.push("Pidió exámenes que no cambiaban el manejo ("+sobra.map(e=>EX[e].n).join(", ")+"): elija cada examen según la pregunta clínica.");
+ else if(!falt.length)bien.push("Eligió los exámenes clave del caso.");
+ return[bien,[...new Set(temas)]]}
+
+// ===================== ROSTRO DEL PACIENTE =====================
+function animo(p){const s=p.vivo?p.salud():0;if(!p.vivo)return"muerto";if(s<55||p.hipo||p.sint.size)return"llora";if(p.paMed>=160||p.hba1c>=9)return"dolor";return p.paMed<140?"feliz":"neutro"}
+const MIRA={muerto:"Su paciente ha fallecido.",llora:"Su paciente sufre y lo mira esperando ayuda.",dolor:"Su paciente está preocupado: algo no anda bien.",neutro:"Su paciente lo mira, atento a lo que usted decida.",feliz:"Su paciente se siente mejor y confía en usted."};
+function rostro(p){const f=p.f,a=animo(p),M=a==="muerto",piel=M?"#c9c4bb":(f.sexo==="F"?"#d9a77f":"#c58c62"),pelo=f.edad>=58?"#9a948c":"#2b2420";
+ const boca=M?'<path d="M82 132h36" stroke="#5a4a40" stroke-width="3"/>':a==="feliz"?'<path d="M80 127q20 14 40 0" fill="none" stroke="#6b3a2e" stroke-width="3.5" stroke-linecap="round"/>':a==="neutro"?'<path d="M84 131h32" stroke="#6b3a2e" stroke-width="3.5" stroke-linecap="round"/>':'<path d="M80 137q20-14 40 0" fill="none" stroke="#6b3a2e" stroke-width="3.5" stroke-linecap="round"/>';
+ const ojos=M?'<path d="M66 92l12 10M78 92l-12 10M122 92l12 10M134 92l-12 10" stroke="#3a302a" stroke-width="3"/>':'<g class="ojos"><ellipse cx="72" cy="97" rx="7" ry="8" fill="#fff"/><ellipse cx="128" cy="97" rx="7" ry="8" fill="#fff"/><circle cx="72" cy="98" r="4.2" fill="#2a1f1a"/><circle cx="128" cy="98" r="4.2" fill="#2a1f1a"/></g>';
+ const cejas=(a==="dolor"||a==="llora")?`<path d="M60 84l22-7M140 84l-22-7" stroke="${pelo}" stroke-width="4" stroke-linecap="round"/>`:`<path d="M60 80q12-6 24 0M116 80q12-6 24 0" fill="none" stroke="${pelo}" stroke-width="4" stroke-linecap="round"/>`;
+ const extra=a==="llora"?'<path class="lagrima" d="M70 108q-4 10 0 14q4-4 0-14zM130 108q-4 10 0 14q4-4 0-14z" fill="#7fb3d5"/>':a==="dolor"?'<path d="M150 70q-5 9 0 12q5-3 0-12z" fill="#7fb3d5"/>':"";
+ const cab=f.sexo==="F"?`<path d="M40 100q-6-70 60-72q66 2 60 72v50q-10-10-12-40q-4-40-48-44q-44 4-48 44q-2 30-12 40z" fill="${pelo}"/>`:`<path d="M46 86q0-56 54-58q54 2 54 58q-8-26-54-30q-46 4-54 30z" fill="${pelo}"/>`;
+ return`<svg viewBox="0 0 200 200" width="136" height="136" role="img" aria-label="Rostro del paciente: ${MIRA[a]}" ${M?'style="filter:grayscale(1)"':""}><circle cx="100" cy="100" r="96" fill="${M?"#26221E":"#DDD3C0"}"/><rect x="80" y="150" width="40" height="30" fill="${piel}"/><path d="M28 200q0-36 72-40q72 4 72 40z" fill="${M?"#55504a":"#8A6B3C"}"/><ellipse cx="100" cy="104" rx="52" ry="62" fill="${piel}"/>${cab}${cejas}${ojos}${extra}<path d="M100 104q-6 16 0 18" fill="none" stroke="#00000033" stroke-width="2.5"/>${boca}${f.edad>=60?'<path d="M64 118q8 4 14 2M122 120q6 2 14-2" stroke="#00000026" stroke-width="2" fill="none"/>':""}</svg>`}
+const caraHTML=p=>`<div class="rostro">${rostro(p)}<p class="mira">${MIRA[animo(p)]}</p></div>`;
+// ===================== INTERFAZ =====================
+const $=s=>document.querySelector(s),app=$("#app");let P=null,caso="Carlos",prox=1,pendiente=false,aviso="";
+const n1=x=>x.toFixed(1).replace(".",",");
+function inicio(){app.innerHTML=`<div class="msg negro">✉ <b>Bienvenido, doctor.</b> Hoy tiene un paciente nuevo en consulta.</div>
+ <h2>ELIJA SU PACIENTE</h2><div class="casos">${Object.values(CASOS).map(c=>`<button data-c="${c.nombre}" aria-pressed="${c.nombre===caso}"><b>${c.nombre}${!premium()&&c.nombre!=="Carlos"?" 🔒":""}</b><small>${c.edad} años · ${c.grav}</small><small>${c.dx}</small></button>`).join("")}
+ <button data-c="azar" aria-pressed="${caso==="azar"}"><b>Al azar</b><small>paciente nuevo</small><small>${premium()?"sin límite":"1 gratis al día"}</small></button></div>
+ <button class="btn" id="recibir">RECIBIR PACIENTE</button><button class="btn sec" id="esp">MI ESPACIO · PROGRESO Y REPASO</button><button class="btn sec" id="term">ABRIR TERMINAL TOMIRIS${premium()?"":" 🔒"}</button>
+ <h2>CÓMO SE JUEGA</h2><ul class="p"><li>Cada cita usted ve la presión de hoy y lo que el paciente refiere.</li><li>Los exámenes solo los conoce si los pide.</li><li>Arma el plan y decide cuándo volver a verlo.</li><li>Si toma decisiones de riesgo, TOMIRIS le pide justificarlas.</li><li>Sin manejo, la enfermedad avanza. El paciente puede morir.</li><li>A los 12 meses recibe su calificación y qué repasar.</li></ul>
+ <p class="muted c">Datos sintéticos con fin educativo. No diagnostica ni prescribe.</p>`;
+ $("#term").onclick=()=>premium()?terminal():espacio('<div class="msg">La Terminal TOMIRIS es parte de Premium.</div>');$("#esp").onclick=()=>espacio();
+ app.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{caso=b.dataset.c;inicio()});$("#recibir").onclick=()=>{const d=DB();if(!premium()){if(caso!=="Carlos"&&caso!=="azar")return espacio(`<div class="msg">${caso} es parte de Premium. En la versión gratis puede atender a Carlos y un paciente al azar por día.</div>`);
+  if(caso==="azar"){if(d.azarDia===hoyStr())return espacio('<div class="msg">Ya atendió su paciente gratis de hoy. Vuelva mañana o active Premium.</div>');d.azarDia=hoyStr();guardarDB(d)}}
+  nuevoCaso(caso==="azar"?azar():CASOS[caso])}}
+function grafica(h,ancho=400){if(!h.length)return"";const W=ancho,H=150,x=m=>34+(m-0)*(W-44)/12,y=v=>H-20-(clip(v,90,200)-90)*(H-34)/110;
+ const real=h.map(d=>`${x(d.mes)},${y(d.pas)}`).join(" ");
+ return`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Presión sistólica por mes"><rect x="34" y="${y(134)}" width="${W-44}" height="${y(112)-y(134)}" fill="#3F5F56" opacity=".13"/>
+ <line x1="34" x2="${W-10}" y1="${y(140)}" y2="${y(140)}" stroke="#7A2E26" stroke-dasharray="4 3"/><text x="${W-12}" y="${y(140)-4}" text-anchor="end" font-size="11" fill="#7A2E26">meta 140</text>
+ ${[100,140,180].map(v=>`<text x="28" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#5d554a">${v}</text>`).join("")}${[0,3,6,9,12].map(m=>`<text x="${x(m)}" y="${H-5}" text-anchor="middle" font-size="11" fill="#5d554a">${m}</text>`).join("")}
+ ${ancho>0&&h.some(d=>d.real)?`<polyline points="${real}" fill="none" stroke="#26221E" stroke-width="2.5"/>`:""}
+ ${h.map(d=>`<circle cx="${x(d.mes)}" cy="${y(d.paMed)}" r="4" fill="#8A6B3C"/>`).join("")}</svg>`}
+function consulta(){const p=P,f=p.f;if(!p.vivo||p.mes>=R.meses)return final();
+ const pad=Math.round(f.pad+.5*(p.paMed-f.pas)),L=p.lab,st=p.visitas.reduce((s,v)=>s+v.est,0);
+ const medidas=p.visitas.filter(v=>v.pa).map(v=>({mes:v.mes,paMed:v.pa}));medidas.push({mes:p.mes,paMed:p.paMed});
+ app.innerHTML=`<div class="msg">✉ <b>${p.visitas.length?"Recordatorio: hoy tiene cita de control":"Paciente nuevo"}: ${f.nombre}</b><br>Mes ${p.mes} de 12 · ${"★".repeat(Math.min(st,30))||"sin estrellas aún"}</div>
+ ${aviso}
+ <div class="ficha">${caraHTML(p)}<b>${f.nombre}</b>, ${f.edad} años · IMC ${n1(f.imc)} · ${f.fuma?"fuma":"no fuma"} · ejercicio ${f.act} min/sem
+  <div class="pa">PA ${Math.round(p.paMed)}/${pad}</div><div class="refiere">«${p.refiere()}»</div>
+  ${L&&Object.keys(L).length?`<div class="lab">${Object.entries(L).map(([e,o])=>`<div>${EX[e].c}<b>${fmt(e,o.v)}</b><small>${EX[e].m} · mes ${o.mes}</small></div>`).join("")}</div>`:`<p class="muted">Sin exámenes. Elija abajo cuáles pedir.</p>`}
+ </div>
+ <h2>¿QUÉ EXÁMENES PIDE HOY?</h2><div class="trat">${Object.entries(EX).map(([e,x])=>`<label><input type="checkbox" id="e_${e}" ${p.hoy(e)?"checked disabled":""}><span><b>${x.n}</b>${p.hoy(e)?"<small>recibido hoy</small>":""}</span></label>`).join("")}</div>
+ <button class="btn sec" id="ex">PEDIR LOS SELECCIONADOS</button>
+ ${p.visitas.length?`<h2>PRESIÓN MEDIDA EN CADA CITA</h2>${grafica(medidas)}`:""}
+ <h2>PLAN DE ESTA CONSULTA</h2><div class="trat">${Object.entries(TRAT).map(([k,t])=>`<label><input type="checkbox" id="t_${k}" ${(p._tmp||p.plan).has(k)?"checked":""}><span><b>${t.n}</b><small>${t.c}</small></span></label>`).join("")}</div>
+ <h2>PRÓXIMA CITA EN</h2><div class="chips">${[1,2,3].map(m=>`<button data-m="${m}" aria-pressed="${prox===m}">${m} ${m>1?"meses":"mes"}</button>`).join("")}</div>
+ ${pendiente?`<textarea id="just" placeholder="Escriba su justificación (mínimo 15 caracteres)"></textarea>`:""}
+ <button class="btn" id="cerrar">CERRAR CONSULTA</button><button class="btn sec" id="apl" ${p.visitas.length?"":"disabled"}>APLAZAR CITA</button>`;
+ $("#ex").onclick=()=>{const s=Object.keys(EX).filter(e=>$("#e_"+e).checked&&!p.hoy(e));if(!s.length)return;guardarPlan();p.examenes(s);consulta()};
+ app.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{prox=+b.dataset.m;guardarPlan();consulta()});
+ $("#cerrar").onclick=cerrar;$("#apl").onclick=()=>{p.aplazar();pendiente=false;aviso=`<div class="msg rojo">Cita aplazada: su paciente siguió un mes sin control.</div>`;consulta();scrollTo(0,0)}}
+let planTmp=null;function guardarPlan(){planTmp=new Set(Object.keys(TRAT).filter(k=>$("#t_"+k).checked));P._tmp=planTmp}
+function cerrar(){const p=P,plan=new Set(Object.keys(TRAT).filter(k=>$("#t_"+k).checked)),al=alertas(p,plan,prox),j=$("#just")?$("#just").value:"";
+ if(al.length&&j.trim().length<R.minJust&&!pendiente){pendiente=true;aviso=`<div class="msg rojo"><b>ALERTA ÉTICA</b><br>${al.map(a=>a[1]).join("<br>")}<br><i>¿Es consciente? Justifique abajo y cierre de nuevo. Quedará en su registro.</i></div>`;
+  const keep=plan;consulta();Object.keys(TRAT).forEach(k=>$("#t_"+k).checked=keep.has(k));$("#just").focus();return}
+ const est=p.consulta(plan,prox,j);pendiente=false;p._tmp=null;const s=p.visitas.at(-1).est;
+ aviso=p.vivo&&p.mes<R.meses?`<div class="msg ${s>=2?"verde":"negro"}">${"★".repeat(s)||"☆"} ${s>=2?"Buen manejo: su paciente va mejor.":"Su paciente aún está fuera de meta. Revise el plan."}</div>`:"";
+ consulta();scrollTo(0,0)}
+function final(){const p=P,c=calificar(p),[bien,temas]=retro(p,c),h=p.hist;guardarPartida(p,c,temas);
+ const suf=!p.vivo?`<div class="msg negro"><b style="letter-spacing:.3em">✝ SUFRAGIO</b><br>TOMIRIS lamenta comunicarle el fallecimiento de <b>${p.f.nombre}</b> en el mes ${p.mes}, por ${p.causa}. Su familia agradece la atención recibida.</div>`:`<div class="msg verde"><b>Fin del seguimiento.</b> ${p.f.nombre} completó 12 meses a su cargo.</div>`;
+ app.innerHTML=`${suf}${caraHTML(p)}<h2>CALIFICACIÓN</h2><div class="nota">${c.total} / 100</div><p class="c"><b>${c.titulo}</b> · ★ ${c.est} estrellas</p>
+ <div class="comp">${Object.entries(c.d).map(([k,[v,mx]])=>`<div>${k}</div><div>${Math.round(v)} / ${mx}</div>`).join("")}</div>
+ <h2>LA VERDAD QUE NO VEÍA</h2><p class="muted c">Línea: presión real. Puntos: lo que usted midió en consulta.</p>${grafica(h.map(d=>({...d,real:1})))}
+ <p class="c">Al final: PAS ${Math.round(p.pas)} · HbA1c ${n1(p.hba1c)} % · LDL ${Math.round(p.ldl)} · TFGe ${Math.round(p.tfg)} (inició en ${Math.round(p.tfg0)})</p>
+ <h2>LO QUE HIZO BIEN</h2><ul>${bien.map(b=>`<li>${b}</li>`).join("")||"<li>—</li>"}</ul>
+ <h2>TEMAS PARA REPASAR</h2><ul>${temas.map(b=>`<li>${b}</li>`).join("")||"<li>Ninguno. Excelente.</li>"}</ul>
+ ${p.dxNuevos.length?`<h2>LA PATOLOGÍA CAMBIÓ</h2><ul>${p.dxNuevos.map(([m,t])=>`<li>Mes ${m}: apareció ${t}.</li>`).join("")}</ul>`:""}
+ <h2>HISTORIA CLÍNICA</h2><div class="hist">${p.visitas.map(v=>`<div><b>Mes ${v.mes}</b> · ${v.pa?`PA ${v.pa}`:"aplazada"}${v.lab?` · ${v.lab}`:""}<br>Plan: ${v.plan.map(k=>TRAT[k].n.split(" (")[0]).join(", ")||"ninguno"} · próxima en ${v.prox} m${v.alertas.length&&v.alertas[0]!=="aplazo"?`<br><i>Alerta: ${v.alertas.join(", ")}${v.just?` · Justificó: «${v.just}»`:" · sin justificar"}</i>`:""}</div>`).join("")}</div>
+ <button class="btn sec" id="ir_esp">VER MI ESPACIO Y REPASO</button><button class="btn" id="otra">ATENDER OTRO PACIENTE</button>`;$("#ir_esp").onclick=()=>espacio();$("#otra").onclick=()=>{P=null;inicio();scrollTo(0,0)}}
+// ===================== TERMINAL TOMIRIS (centro de control) =====================
+const POL={
+ "Ausente":{aplaza:.5,fn:(p,m)=>[new Set(),3,""]},
+ "Reactivo":{aplaza:0,fn:(p,m)=>{m.n=m.n??0;if(p.visitas.length){m.n+=p.paMed>=140?1:p.paMed<125?-1:0}else m.n=1;m.n=clip(m.n,0,3);const s=new Set(ANTI.slice(0,m.n));s.add("metformina");s.add("estatina");return[s,1,""]}},
+ "Todo de una":{aplaza:0,fn:(p,m)=>[new Set(Object.keys(TRAT)),3,""]},
+ "Por tendencia":{aplaza:0,fn:(p,m)=>{const pri=!p.visitas.length;m.pa=m.pa||[];m.pa.push(p.paMed);m.ev=m.ev||new Set();
+  if(pri||p.mes-(m.ex??-9)>=3){p.examenes(["hba1c","lipidos","renal","k"]);m.ex=p.mes}
+  const s=new Set(p.plan);s.add("estilo");for(const a of [...s])if(p.sint.has(a)&&a!=="estatina"){s.delete(a);m.ev.add(a)}
+  if(p.lv("k")>=5.2||p.lv("renal")<30)m.ev.add("araii");const ord=ANTI.filter(a=>!m.ev.has(a));let n=ANTI.filter(a=>s.has(a)).length;
+  if(pri)n=p.paMed>=160?2:p.paMed>=140?1:0;else if(p.mes-(m.cb??-9)>=2){const med=(m.pa.at(-1)+(m.pa.at(-2)??m.pa.at(-1)))/2;const n2=n+(med>=140?1:med<112?-1:0);if(n2!==n){n=n2;m.cb=p.mes}}
+  ANTI.forEach(a=>s.delete(a));ord.slice(0,clip(n,0,ord.length)).forEach(a=>s.add(a));
+  if(p.lv("hba1c")>=6.5&&p.lv("renal")>=30)s.add("metformina");if(p.lv("renal")<30)s.delete("metformina");
+  if(p.lv("hba1c")>=7&&p.hoy("hba1c")&&p.mes>=3&&!m.ev.has("isglt2"))s.add("isglt2");if(p.lv("lipidos")>=100)s.add("estatina");
+  const prox=(p.paMed>=140||!igual(s,p.plan))?1:3;return[s,prox,alertas(p,s,prox).length?"Combinación indicada; vigilaré potasio, función renal y presión.":""]}}};
+function jugarV(f,nom,seed){const p=new Paciente(f,seed),m={},az=rng(seed+7),pol=POL[nom];
+ while(p.vivo&&p.mes<12){if(p.visitas.length&&az()<pol.aplaza){p.aplazar();continue}const[s,pr,j]=pol.fn(p,m);p.consulta(s,pr,j)}return p}
+let TS={partidas:[],sel:0,tab:"dec"};
+function cohorte(n=30){TS.partidas=[];let k=0;for(let i=0;i<n;i++){const f=azar(1000+i);for(const e of Object.keys(POL)){const p=jugarV(f,e,1000+i);p.est=e;p.id=++k;TS.partidas.push(p)}}TS.sel=0}
+function estado(p){return !p.vivo?["FALLECIDO","#b5483c"]:(p.pas<140&&p.hba1c<7&&p.ldl<100)?["CONTROLADO","#5f9d86"]:p.hipo||p.sint.size?["EN RIESGO","#d4a24c"]:["FUERA DE META","#c9b99a"]}
+function chartT(p){const W=620,H=210,x=m=>40+m*(W-56)/12,y=v=>H-24-(clip(v,90,200)-90)*(H-40)/110,yh=v=>H-24-(clip(v,5,12)-5)*(H-40)/7;
+ const lp=[{mes:0,pas:p.f.pas,hba1c:p.f.hba1c},...p.hist];
+ return`<svg viewBox="0 0 ${W} ${H}" width="100%"><rect width="${W}" height="${H}" fill="#14110f"/>${[100,120,140,160,180,200].map(v=>`<line x1="40" x2="${W-16}" y1="${y(v)}" y2="${y(v)}" stroke="#2c2622"/><text x="34" y="${y(v)+4}" fill="#8f8577" font-size="10" text-anchor="end">${v}</text>`).join("")}
+ <line x1="40" x2="${W-16}" y1="${y(140)}" y2="${y(140)}" stroke="#b5483c" stroke-dasharray="5 4"/>
+ <polyline points="${lp.map(d=>`${x(d.mes)},${y(d.pas)}`).join(" ")}" fill="none" stroke="#e8dcc4" stroke-width="2"/>
+ <polyline points="${lp.map(d=>`${x(d.mes)},${yh(d.hba1c)}`).join(" ")}" fill="none" stroke="#8A6B3C" stroke-width="2"/>
+ ${p.visitas.map(v=>`<line x1="${x(v.mes)}" x2="${x(v.mes)}" y1="20" y2="${H-24}" stroke="#4a6f63" stroke-dasharray="2 3"/><text x="${x(v.mes)+3}" y="30" fill="#5f9d86" font-size="9">${v.pa?"C":"A"}</text>`).join("")}
+ ${[0,3,6,9,12].map(m=>`<text x="${x(m)}" y="${H-8}" fill="#8f8577" font-size="10" text-anchor="middle">mes ${m}</text>`).join("")}
+ <text x="48" y="16" fill="#e8dcc4" font-size="11">— PAS (mmHg)</text><text x="150" y="16" fill="#8A6B3C" font-size="11">— HbA1c (escala 5–12 %)</text><text x="300" y="16" fill="#5f9d86" font-size="11">C cita · A aplazada</text></svg>`}
+function terminal(){document.body.classList.add("term");if(!TS.partidas.length)cohorte();const P0=TS.partidas[TS.sel],c=calificar(P0),[bien,temas]=retro(P0,c);
+ const res=Object.keys(POL).map(e=>{const g=TS.partidas.filter(p=>p.est===e);return[e,g.filter(p=>estado(p)[0]==="CONTROLADO").length/g.length,g.filter(p=>!p.vivo).length,g.reduce((s,p)=>s+calificar(p).total,0)/g.length]});
+ const diario=TS.partidas.flatMap(p=>[...(p.evento?[[p.mes,p.id,`${p.f.nombre}: ${p.evento[0]}${p.evento[1]?" (fatal)":""}`]]:[]),...p.dxNuevos.map(([m,t])=>[m,p.id,`${p.f.nombre}: nuevo diagnóstico, ${t}`]),...p.hist.filter(h=>h.hipo).slice(0,1).map(h=>[h.mes,p.id,`${p.f.nombre}: hipotensión`])]).sort((a,b)=>a[0]-b[0]);
+ const tabs={dec:`<table><tr><th>Mes</th><th>PA</th><th>Exámenes</th><th>Plan</th><th>Próx.</th><th>Alertas / justificación</th></tr>${P0.visitas.map(v=>`<tr><td>${v.mes}</td><td>${v.pa??"aplazada"}</td><td>${v.lab??""}</td><td>${v.plan.map(k=>TRAT[k].n.split(" (")[0]).join(", ")||"—"}</td><td>${v.prox} m</td><td>${v.alertas.filter(a=>a!=="aplazo").join(", ")}${v.just?" · «"+v.just+"»":""}</td></tr>`).join("")}</table>`,
+  dia:`<table><tr><th>Mes</th><th>#</th><th>Evento</th></tr>${diario.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td>${d[2]}</td></tr>`).join("")||"<tr><td colspan=3>Sin eventos</td></tr>"}</table>`,
+  pro:`<table><tr><th>Estudiante simulado</th><th>Controlados</th><th>Fallecidos</th><th>Nota media</th></tr>${res.map(r=>`<tr><td>${r[0]}</td><td>${Math.round(r[1]*100)} %</td><td>${r[2]}</td><td>${Math.round(r[3])}</td></tr>`).join("")}</table><p class="tm">${TS.partidas.length/4} pacientes × 4 posturas. Si el simulador es coherente, «Por tendencia» debe superar a «Ausente».</p>`,
+  ia:`<div class="tia"><b>Experto TOMIRIS · partida #${P0.id} (${P0.est})</b><br>Nota ${c.total}/100 · ${c.titulo}<br><br><b>Lo que hizo bien</b><br>${bien.join("<br>")||"—"}<br><br><b>Temas para repasar</b><br>${temas.join("<br>")||"Ninguno"}</div><p class="tm">Hoy el experto aplica reglas explícitas. Siguiente versión: un modelo de lenguaje que redacta la retroalimentación a partir de este registro.</p>`};
+ app.innerHTML=`<div class="tbar"><b>TOMIRIS · TERMINAL</b><span>${TS.partidas.length} partidas · cohorte simulada en este navegador</span><span><button id="tnew">Nueva cohorte</button><button id="tback">Volver a la app</button></span></div>
+ <div class="tgrid"><section class="tw"><h3>OBSERVACIÓN DE PACIENTES</h3><div class="tscroll"><table><tr><th>#</th><th>Paciente</th><th>Estudiante</th><th>PAS</th><th>HbA1c</th><th>Estado</th></tr>${TS.partidas.map((p,i)=>{const[e,col]=estado(p);return`<tr data-i="${i}" class="${i===TS.sel?"tsel":""}"><td>${p.id}</td><td>${p.f.nombre}, ${p.f.edad}</td><td>${p.est}</td><td>${Math.round(p.pas)}</td><td>${p.hba1c.toFixed(1)}</td><td style="color:${col}">${e}</td></tr>`}).join("")}</table></div></section>
+ <section class="tc"><h3>GRÁFICO · #${P0.id} ${P0.f.nombre} · ${P0.est}</h3><div class="tface">${rostro(P0)}<div><b>${estado(P0)[0]}</b><br>PAS ${Math.round(P0.pas)} · HbA1c ${P0.hba1c.toFixed(1)} · LDL ${Math.round(P0.ldl)} · TFGe ${Math.round(P0.tfg)}<br>Nota ${c.total}/100</div></div>${chartT(P0)}</section></div>
+ <section class="tbot"><div class="ttabs">${[["dec","Decisiones"],["dia","Diario"],["pro","Probador"],["ia","Experto IA"]].map(([k,t])=>`<button data-t="${k}" aria-pressed="${TS.tab===k}">${t}</button>`).join("")}</div><div class="tscroll">${tabs[TS.tab]}</div></section>`;
+ app.querySelectorAll("[data-i]").forEach(r=>r.onclick=()=>{TS.sel=+r.dataset.i;terminal()});app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{TS.tab=b.dataset.t;terminal()});
+ $("#tnew").onclick=()=>{cohorte();terminal()};$("#tback").onclick=()=>{document.body.classList.remove("term");inicio();scrollTo(0,0)}}
+// ===================== MI ESPACIO TOMIRIS (progreso, cuaderno, repaso, premium) =====================
+const PAGO_URL="";   // enlace de pago (Hotmart) cuando la cuenta esté lista
+const SAL="TOMIRIS-AMB-2026",HASH=["2e79d8c06b73775e", "563c7c05529b8c8d", "6147b7ced08fdd01", "2d78b7e4b1ab293d", "39fc8190a00bc25a", "d3cfd0b7454e78e1", "072063f340314976", "521894d3f08b93af", "5d190ecb1dc50430", "8611c6f7a4df2b89", "469c738637fad3fd", "e58162ccc1a8edb4", "9f6c78061fefb2d0", "319c69c1b36823b0", "39aca3d829563a3b", "d0373527e964973d", "39670826bd7c4415", "f6c2d144ebd39a1c", "ed41fb242582a610", "80058318d3d8f784", "ace9b6671ea54e6a", "047a87ae5d0a319f", "1e0c79ea4977c386", "e3dc79f8f1a523a9", "92344241b0e29ea2", "0773946ad07ab0e5", "3d6868ae5e026b7f", "281eb65277aa2298", "ba904a1eaf13ff6d", "b11a472310f541a3", "ddafcd58f8dd6c6b", "7b789f3566cfb5d2", "14fb2e64f82eb253", "c713ef05cd17fe26", "635070447305a4ea", "bb72850baefb76d5", "5e703dbde211990a", "680201b4a326b57d", "251c7de751853e45", "be6d2b8c5cb6ebf2"];
+const hoyStr=()=>new Date().toLocaleDateString("en-CA");
+function DB(){try{return JSON.parse(localStorage.getItem("tomiris_v1"))||{}}catch(e){return{}}}
+function guardarDB(d){try{localStorage.setItem("tomiris_v1",JSON.stringify(d))}catch(e){}}
+const premium=()=>!!DB().premium;
+function racha(d){const ds=[...new Set((d.partidas||[]).map(x=>x.fecha))].sort().reverse();let n=0,t=new Date();for(const f of ds){if(f===t.toLocaleDateString("en-CA")){n++;t.setDate(t.getDate()-1)}else break}return n}
+function guardarPartida(p,c,temas){if(p._guardado)return;p._guardado=1;const d=DB();d.partidas=d.partidas||[];
+ d.partidas.unshift({fecha:hoyStr(),nombre:p.f.nombre,edad:p.f.edad,dx:p.f.dx,nota:c.total,titulo:c.titulo,estrellas:c.est,vivo:p.vivo,temas,repaso:p._repaso||null});d.partidas=d.partidas.slice(0,200);guardarDB(d)}
+async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("").slice(0,16)}
+async function activar(){const c=($("#codigo").value||"").trim().toUpperCase();const ok=HASH.includes(await sha(SAL+c));
+ if(ok){const d=DB();d.premium=true;d.codigo=c;guardarDB(d);espacio('<div class="msg verde">Premium activado. Bienvenido a TOMIRIS completo.</div>')}else $("#cmsg").textContent="Código no válido. Revise que esté bien escrito (ejemplo: TOM-1A2B-3C4D)."}
+function temasFrec(d){const m={};for(const x of d.partidas||[])for(const t of x.temas||[])m[t]=(m[t]||0)+1;return Object.entries(m).sort((a,b)=>b[1]-a[1])}
+function pacienteRepaso(tema){const f=azar(Date.now()),t=tema.toLowerCase();f.nombre=f.nombre;f.grav="repaso";
+ if(/diabetes|hba1c|antidiab|examen/.test(t)){f.hba1c=8.9;f.ldl=158;f.dx="Hipertensión, diabetes y dislipidemia"}
+ else if(/potasio|renal|riñón|nefro|contraind/.test(t)){f.tfge=38;f.k=5.1;f.hba1c=Math.max(f.hba1c,7.6);f.dx="Hipertensión, diabetes y enfermedad renal"}
+ else if(/hipotens|sobretrat/.test(t)){f.edad=72;f.pas=152}
+ else if(/inercia|seguimiento|intensificar/.test(t)){f.pas=174;f.pad=98}
+ else if(/polifarmacia|adversos/.test(t)){f.pas=166;f.hba1c=8.7;f.ldl=172;f.dx="Hipertensión, diabetes y dislipidemia"}
+ else if(/estatina|cardiovascular/.test(t)){f.ldl=176}
+ return f}
+function nuevoCaso(f,repaso){P=new Paciente(f,Math.floor(Math.random()*1e9));P._repaso=repaso||null;prox=1;aviso=repaso?`<div class="msg">Paciente de repaso: <b>${repaso}</b></div>`:"";pendiente=false;consulta();scrollTo(0,0)}
+function espacio(extra=""){const d=DB(),ps=d.partidas||[],tf=temasFrec(d),media=ps.length?Math.round(ps.reduce((s,x)=>s+x.nota,0)/ps.length):0,pr=premium();
+ app.innerHTML=`${extra}<h2>MI ESPACIO TOMIRIS</h2>
+ <div class="lab"><div>Pacientes<b>${ps.length}</b></div><div>Nota media<b>${ps.length?media:"—"}</b></div><div>Racha<b>${racha(d)} días</b></div></div>
+ <h2>REPASO INTELIGENTE</h2>${tf.length?`<p class="p">Sus errores más repetidos vuelven como pacientes nuevos con la misma trampa.</p><div class="trat">${tf.slice(0,4).map(([t,n],i)=>`<label style="grid-template-columns:1fr auto"><span><b>${t}</b><small>${n} ${n>1?"veces":"vez"}</small></span><button class="rep" data-r="${i}">${pr?"Atender":"🔒"}</button></label>`).join("")}</div>`:`<p class="muted">Atienda su primer paciente: sus errores aparecerán aquí para repasarlos.</p>`}
+ <h2>MI CUADERNO CLÍNICO</h2>${ps.length?`<div class="hist">${ps.slice(0,pr?50:3).map(x=>`<div><b>${x.nombre}</b>, ${x.edad} · ${x.dx}<br>${x.fecha} · Nota ${x.nota}/100 · ${x.titulo}${x.vivo?"":" · ✝"}${x.repaso?" · repaso":""}${x.temas&&x.temas.length?`<br><small>Repasar: ${x.temas.slice(0,2).join(" · ")}</small>`:""}</div>`).join("")}</div>${!pr&&ps.length>3?`<p class="muted c">Premium guarda todo su historial.</p>`:""}`:`<p class="muted">Aquí se escribirá solo su cuaderno: cada paciente, su nota y lo que debe repasar.</p>`}
+ ${pr?`<div class="msg verde">Cuenta Premium activa</div>`:`<h2>TOMIRIS PREMIUM</h2><ul class="p"><li>Todos los pacientes y casos al azar sin límite</li><li>Repaso inteligente con pacientes de sus errores</li><li>Cuaderno clínico completo y Terminal TOMIRIS</li></ul>
+ <p class="c"><b>Pase de vacaciones: $19.900 por 3 meses</b></p>${PAGO_URL?`<a class="btn" style="text-align:center;text-decoration:none" href="${PAGO_URL}" target="_blank" rel="noopener">OBTENER PREMIUM</a>`:`<p class="muted c">La compra en línea abre pronto.</p>`}
+ <p class="p">¿Ya tiene su código?</p><input id="codigo" placeholder="TOM-XXXX-XXXX" style="width:100%;box-sizing:border-box;font-size:17px;padding:9px;border:1px solid var(--piedra2)"><button class="btn sec" id="act">ACTIVAR CÓDIGO</button><p id="cmsg" class="muted"></p>`}
+ <button class="btn" id="volver">VOLVER A CONSULTA</button>`;
+ app.querySelectorAll(".rep").forEach(b=>b.onclick=()=>{if(!premium())return espacio('<div class="msg">El repaso inteligente es parte de Premium.</div>');const t=tf[+b.dataset.r][0];nuevoCaso(pacienteRepaso(t),t)});
+ if($("#act"))$("#act").onclick=activar;$("#volver").onclick=()=>{inicio();scrollTo(0,0)};scrollTo(0,0)}
+inicio();
+</script>
