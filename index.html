@@ -303,7 +303,7 @@ function terminal(){document.body.classList.add("term");if(!TS.partidas.length)c
  app.querySelectorAll("[data-i]").forEach(r=>r.onclick=()=>{TS.sel=+r.dataset.i;terminal()});app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{TS.tab=b.dataset.t;terminal()});
  $("#tnew").onclick=()=>{cohorte();terminal()};$("#tback").onclick=()=>{document.body.classList.remove("term");inicio();scrollTo(0,0)}}
 // ===================== MI ESPACIO TOMIRIS (progreso, cuaderno, repaso, premium) =====================
-const PAGO_URL="";   // enlace de pago (Hotmart) cuando la cuenta esté lista
+const PAGO_URL="https://pay.hotmart.com/D108764744M";   // enlace de pago (Hotmart) cuando la cuenta esté lista
 const SAL="TOMIRIS-AMB-2026",HASH=["2e79d8c06b73775e", "563c7c05529b8c8d", "6147b7ced08fdd01", "2d78b7e4b1ab293d", "39fc8190a00bc25a", "d3cfd0b7454e78e1", "072063f340314976", "521894d3f08b93af", "5d190ecb1dc50430", "8611c6f7a4df2b89", "469c738637fad3fd", "e58162ccc1a8edb4", "9f6c78061fefb2d0", "319c69c1b36823b0", "39aca3d829563a3b", "d0373527e964973d", "39670826bd7c4415", "f6c2d144ebd39a1c", "ed41fb242582a610", "80058318d3d8f784", "ace9b6671ea54e6a", "047a87ae5d0a319f", "1e0c79ea4977c386", "e3dc79f8f1a523a9", "92344241b0e29ea2", "0773946ad07ab0e5", "3d6868ae5e026b7f", "281eb65277aa2298", "ba904a1eaf13ff6d", "b11a472310f541a3", "ddafcd58f8dd6c6b", "7b789f3566cfb5d2", "14fb2e64f82eb253", "c713ef05cd17fe26", "635070447305a4ea", "bb72850baefb76d5", "5e703dbde211990a", "680201b4a326b57d", "251c7de751853e45", "be6d2b8c5cb6ebf2"];
 const hoyStr=()=>new Date().toLocaleDateString("en-CA");
 function DB(){try{return JSON.parse(localStorage.getItem("tomiris_v1"))||{}}catch(e){return{}}}
