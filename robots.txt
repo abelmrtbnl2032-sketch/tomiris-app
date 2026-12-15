@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abelmrtbnl2032-sketch.github.io/tomiris-app/sitemap.xml
