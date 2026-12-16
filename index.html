@@ -58,12 +58,18 @@ body.term .wrap{max-width:1240px;background:#0f0d0c;color:#e8dcc4}body.term .fro
 .rostro{display:flex;flex-direction:column;align-items:center;margin-bottom:4px}.mira{font-style:italic;margin:4px 0 6px;font-size:15px}
 @media (prefers-reduced-motion:no-preference){.ojos{animation:parpadeo 4.5s infinite;transform-origin:100px 97px}@keyframes parpadeo{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
 .lagrima{animation:cae 1.6s ease-in infinite}@keyframes cae{0%{transform:translateY(0);opacity:1}100%{transform:translateY(14px);opacity:0}}.msg,.ficha{animation:sube .25s ease-out}@keyframes sube{from{transform:translateY(4px);opacity:.6}}}
+#p3d{position:relative;margin:10px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;background:radial-gradient(ellipse at 50% 30%,#4a4038 0%,#26221E 62%,#15120f 100%);border-bottom:3px solid var(--bronce);color:var(--papel);overflow:hidden}
+#p3d canvas{display:block;width:100%;height:270px;touch-action:pan-y;cursor:grab}
+.p3d-cap{position:absolute;top:10px;left:0;right:0;text-align:center;font-family:var(--disp);letter-spacing:.2em;font-size:11px;pointer-events:none}.p3d-cap b{display:block;color:#e8d3a6}.p3d-cap span{font-family:var(--texto);letter-spacing:.05em;font-size:13px;opacity:.85}
+.p3d-org{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:0 8px 10px}.p3d-org span{font-size:12.5px;border:1px solid;padding:2px 8px;background:rgba(15,13,12,.55)}.p3d-org i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+body.term #p3d{display:none}
 </style>
 
 <div class="wrap">
   <header class="fronton"><h1>TOMIRIS</h1><br><small>SIMULADOR DE EVOLUCIÓN CLÍNICA</small></header>
   <div class="columnas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="zocalo"></div><div class="zocalo"></div>
+  <div id="p3d" hidden></div>
   <main id="app"></main>
 </div>
 
@@ -337,6 +343,8 @@ function espacio(extra=""){const d=DB(),ps=d.partidas||[],tf=temasFrec(d),media=
  app.querySelectorAll(".rep").forEach(b=>b.onclick=()=>{if(!premium())return espacio('<div class="msg">El repaso inteligente es parte de Premium.</div>');const t=tf[+b.dataset.r][0];nuevoCaso(pacienteRepaso(t),t)});
  if($("#act"))$("#act").onclick=activar;$("#volver").onclick=()=>{inicio();scrollTo(0,0)};scrollTo(0,0)}
 inicio();
+window.TOM_P=()=>P;
 </script>
 <a id="link-casos" href="casos.html" style="display:block;text-align:center;margin:28px auto 40px;color:#c9a24a;font:15px Arial">📚 30 casos clínicos gratis tipo parcial y ECOE →</a>
+<script type="module" src="patient3d.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "389c3ffe0ca2445baca2f852b35326d6"}'></script><!-- End Cloudflare Web Analytics -->
