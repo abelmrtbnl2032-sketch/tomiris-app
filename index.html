@@ -213,7 +213,7 @@ const caraHTML=p=>`<div class="rostro">${rostro(p)}<p class="mira">${MIRA[animo(
 // ===================== INTERFAZ =====================
 const $=s=>document.querySelector(s),app=$("#app");let P=null,caso="Carlos",prox=1,pendiente=false,aviso="";
 const n1=x=>x.toFixed(1).replace(".",",");
-function inicio(){app.innerHTML=`<div class="msg negro">✉ <b>Bienvenido, doctor.</b> Hoy tiene un paciente nuevo en consulta.</div>
+function inicio(){app.innerHTML=`<div class="msg negro">✉ <b>Bienvenido, doctor.</b> 15 minutos al día de casos para llegar preparado al parcial. Hoy tiene un paciente nuevo en consulta.</div>
  <h2>ELIJA SU PACIENTE</h2><div class="casos">${Object.values(CASOS).map(c=>`<button data-c="${c.nombre}" aria-pressed="${c.nombre===caso}"><b>${c.nombre}${!premium()&&c.nombre!=="Carlos"?" 🔒":""}</b><small>${c.edad} años · ${c.grav}</small><small>${c.dx}</small></button>`).join("")}
  <button data-c="azar" aria-pressed="${caso==="azar"}"><b>Al azar</b><small>paciente nuevo</small><small>${premium()?"sin límite":"1 gratis al día"}</small></button></div>
  <button class="btn" id="recibir">RECIBIR PACIENTE</button><button class="btn sec" id="esp">MI ESPACIO · PROGRESO Y REPASO</button><button class="btn sec" id="term">ABRIR TERMINAL TOMIRIS${premium()?"":" 🔒"}</button>
@@ -345,6 +345,6 @@ function espacio(extra=""){const d=DB(),ps=d.partidas||[],tf=temasFrec(d),media=
 inicio();
 window.TOM_P=()=>P;
 </script>
-<a id="link-casos" href="casos.html" style="display:block;text-align:center;margin:28px auto 40px;color:#c9a24a;font:15px Arial">📚 30 casos clínicos gratis tipo parcial y ECOE →</a>
+<a id="link-casos" href="casos.html" style="display:block;text-align:center;margin:28px auto 40px;color:#c9a24a;font:15px Arial">📚 Empieza con un caso gratis de 3 minutos · 30 casos tipo parcial y ECOE →</a>
 <script type="module" src="patient3d.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "389c3ffe0ca2445baca2f852b35326d6"}'></script><!-- End Cloudflare Web Analytics -->
