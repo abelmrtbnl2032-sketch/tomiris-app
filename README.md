@@ -3,8 +3,8 @@
 TOMIRIS es un simulador de pacientes para preparar parciales, ECOE y el examen de residencia. El estudiante atiende un caso, decide, y el paciente evoluciona según lo que hizo. Al final recibe su nota y lo que debe repasar.
 
 - **Abrir TOMIRIS:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/
-- **100 casos clínicos resueltos gratis:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/casos.html
-- **Simulacros gratis de 20 preguntas:** [1](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro.html) · [2](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-2.html) · [3](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-3.html)
+- **120 casos clínicos resueltos gratis:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/casos.html
+- **Simulacros gratis de 20 preguntas:** [1](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro.html) · [2](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-2.html) · [3](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-3.html) · [4](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-4.html)
 - **Licencias para academias y preuniversitarios:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/academias.html
 - **English:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/en.html · **Italiano:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/it.html
 
@@ -24,11 +24,15 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Infarto con elevación del ST: reperfusión a tiempo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-iam-st-reperfusion.html)
 - [Síncope al hacer ejercicio con soplo sistólico](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-estenosis-aortica-sincope.html)
 - [Taquicardia supraventricular estable: qué hacer y en qué orden](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-taquicardia-supraventricular.html)
+- [Dolor torácico con troponina elevada y sin elevación del ST](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-coronario-sin-st.html)
+- [Dolor torácico que mejora al inclinarse: pericarditis aguda](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pericarditis-aguda.html)
+- [Falla cardiaca descompensada con congestión](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-falla-cardiaca-descompensada.html)
 
 ### Cirugía
 
 - [Apendicitis aguda: del dolor migratorio a la conducta](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-apendicitis-alvarado.html)
 - [Colecistitis aguda: cuándo operar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-colecistitis-aguda.html)
+- [Vómito, distensión y cirugía abdominal previa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-obstruccion-intestinal.html)
 
 ### Dermatología
 
@@ -45,6 +49,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Diagnóstico de diabetes tipo 2: los cortes que preguntan](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diagnostico-diabetes.html)
 - [Hipoglucemia en el paciente consciente: la regla 15/15](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipoglucemia-regla-15.html)
 - [Metformina y función renal: cuándo suspender](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-metformina-funcion-renal.html)
+- [Úlcera de pie diabético con celulitis: qué estudiar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pie-diabetico-infectado.html)
 
 ### Dislipidemia
 
@@ -72,6 +77,11 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 ### Geriatría
 
 - [Delirium en el adulto mayor hospitalizado: qué hacer primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-delirium-adulto-mayor.html)
+
+### Ginecología
+
+- [Flujo gris con mal olor: vaginosis bacteriana](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-vaginosis-bacteriana.html)
+- [Relación sin protección hace 36 horas: anticoncepción de emergencia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-anticoncepcion-emergencia.html)
 
 ### Hematología
 
@@ -105,6 +115,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 ### Medicina general
 
 - [Lumbalgia aguda sin banderas rojas: imagen sí o no](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-lumbalgia-aguda.html)
+- [Tamizaje de cáncer de cuello uterino a los 32 años](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-tamizaje-cancer-cervix.html)
 
 ### Neumología
 
@@ -120,6 +131,9 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [ACV isquémico: ventana para trombólisis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-acv-trombolisis-ventana.html)
 - [Cefalea en trueno: el primer examen](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-cefalea-trueno.html)
 - [Convulsión que no para: el primer medicamento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-estado-epileptico.html)
+- [Debilidad ascendente tras una diarrea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-guillain-barre.html)
+- [Déficit neurológico que se resolvió: no es para dar de alta](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ataque-isquemico-transitorio.html)
+- [Crisis de migraña: qué dar y qué evitar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-migrana-crisis.html)
 
 ### Obstetricia
 
@@ -131,10 +145,19 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Sangrado indoloro en el tercer trimestre: lo que no se debe hacer](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-placenta-previa.html)
 - [Trabajo de parto pretérmino: el medicamento que protege al bebé](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-corticoide-antenatal.html)
 
+### Oftalmología
+
+- [Ojo rojo doloroso con visión borrosa y halos](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-glaucoma-agudo.html)
+
 ### Ortopedia
 
 - [Síndrome compartimental: el dolor que no cuadra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-compartimental.html)
 - [Trauma de tobillo: cuándo pedir radiografía](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-esguince-tobillo-ottawa.html)
+
+### Otorrinolaringología
+
+- [Sangrado nasal: la primera maniobra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-epistaxis-anterior.html)
+- [Sinusitis aguda: cuándo sí dar antibiótico](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sinusitis-aguda.html)
 
 ### Pediatría
 
@@ -145,6 +168,9 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Ictericia neonatal: cuándo iniciar fototerapia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ictericia-neonatal-fototerapia.html)
 - [Infección urinaria febril en el lactante: cómo tomar la muestra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-itu-febril-lactante.html)
 - [Otitis media aguda: el antibiótico y la dosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-otitis-media-aguda.html)
+- [Neumonía no grave en un niño: el antibiótico de elección](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-neumonia-nino-amoxicilina.html)
+- [Varicela en un niño sano: qué hacer y qué evitar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-varicela-nino-sano.html)
+- [Fiebre de 5 días con labios rojos y conjuntivitis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-enfermedad-kawasaki.html)
 
 ### Psiquiatría
 
@@ -163,6 +189,8 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 ### Reumatología
 
 - [Ataque de gota en paciente con alopurinol: ¿suspenderlo?](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-gota-alopurinol.html)
+- [Rodilla caliente y fiebre: no esperar para puncionar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-artritis-septica.html)
+- [Cefalea nueva en mayor de 50 años con visión borrosa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-arteritis-celulas-gigantes.html)
 
 ### Toxicología
 
@@ -179,10 +207,9 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Paciente con alcoholismo confuso: qué va antes de la glucosa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-wernicke-tiamina.html)
 - [Paro cardiaco en fibrilación ventricular: la secuencia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-paro-fibrilacion-ventricular.html)
 - [Sepsis con hipotensión: el paquete de la primera hora](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sepsis-primera-hora.html)
+- [Dolor desgarrante hacia la espalda: disección aórtica](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diseccion-aortica.html)
 
 ### Urología
 
 - [Cólico renal: la primera línea de analgesia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-colico-renal-analgesia.html)
 - [Dolor testicular súbito: no perder el tiempo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-torsion-testicular.html)
-
-Autor: Abel Andrés Martínez Brunal, estudiante de medicina en Medellín.
