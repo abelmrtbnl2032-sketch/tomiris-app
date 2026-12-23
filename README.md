@@ -3,7 +3,7 @@
 TOMIRIS es un simulador de pacientes para preparar parciales, ECOE y el examen de residencia. El estudiante atiende un caso, decide, y el paciente evoluciona según lo que hizo. Al final recibe su nota y lo que debe repasar.
 
 - **Abrir TOMIRIS:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/
-- **120 casos clínicos resueltos gratis:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/casos.html
+- **130 casos clínicos resueltos gratis:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/casos.html
 - **Simulacros gratis de 20 preguntas:** [1](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro.html) · [2](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-2.html) · [3](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-3.html) · [4](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-4.html)
 - **Licencias para academias y preuniversitarios:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/academias.html
 - **English:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/en.html · **Italiano:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/it.html
@@ -27,6 +27,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Dolor torácico con troponina elevada y sin elevación del ST](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-coronario-sin-st.html)
 - [Dolor torácico que mejora al inclinarse: pericarditis aguda](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pericarditis-aguda.html)
 - [Falla cardiaca descompensada con congestión](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-falla-cardiaca-descompensada.html)
+- [Fibrilación auricular rápida en un paciente estable](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-fibrilacion-auricular-rvr.html)
 
 ### Cirugía
 
@@ -37,6 +38,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 ### Dermatología
 
 - [Prurito nocturno en toda la familia: escabiosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-escabiosis-permetrina.html)
+- [Vesículas dolorosas en una franja del tórax: herpes zóster](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-herpes-zoster.html)
 
 ### Diabetes
 
@@ -73,6 +75,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Hemorragia digestiva alta: cuándo transfundir](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hemorragia-digestiva-transfusion.html)
 - [Pancreatitis aguda: ¿hace falta la tomografía para el diagnóstico?](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pancreatitis-diagnostico.html)
 - [Sospecha de enfermedad celíaca: el examen inicial](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-enfermedad-celiaca.html)
+- [Úlcera duodenal con Helicobacter pylori positivo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-helicobacter-pylori.html)
 
 ### Geriatría
 
@@ -88,6 +91,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Anemia macrocítica con parestesias: el déficit que no hay que pasar por alto](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-deficit-b12.html)
 - [Anemia microcítica: el examen que confirma déficit de hierro](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-anemia-ferropenica.html)
 - [Trombosis venosa profunda: diagnóstico y tratamiento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-trombosis-venosa-profunda.html)
+- [Fiebre después de quimioterapia: la hora que importa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-neutropenia-febril.html)
 
 ### Hipertensión
 
@@ -111,6 +115,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Sospecha de meningitis bacteriana: no retrasar el antibiótico](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-meningitis-bacteriana.html)
 - [Sífilis gestacional: no esperar para tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sifilis-gestacional.html)
 - [Tos de más de 15 días: cómo estudiar la tuberculosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-tuberculosis-sintomatico-respiratorio.html)
+- [Mordedura profunda de perro desconocido en la mano](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-mordedura-perro-rabia.html)
 
 ### Medicina general
 
@@ -144,6 +149,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 - [Preeclampsia con criterios de severidad: lo que no puede faltar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-preeclampsia-sulfato-magnesio.html)
 - [Sangrado indoloro en el tercer trimestre: lo que no se debe hacer](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-placenta-previa.html)
 - [Trabajo de parto pretérmino: el medicamento que protege al bebé](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-corticoide-antenatal.html)
+- [Quiere embarazarse: qué suplemento empezar ya](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-acido-folico-preconcepcional.html)
 
 ### Oftalmología
 
@@ -153,6 +159,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 
 - [Síndrome compartimental: el dolor que no cuadra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-compartimental.html)
 - [Trauma de tobillo: cuándo pedir radiografía](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-esguince-tobillo-ottawa.html)
+- [Caída en una adulta mayor con pierna acortada y en rotación externa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-fractura-cadera.html)
 
 ### Otorrinolaringología
 
@@ -176,6 +183,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 
 - [Episodio depresivo: qué preguntar y cómo tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-depresion-mayor.html)
 - [Trastorno de ansiedad generalizada: tratamiento de primera línea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ansiedad-generalizada.html)
+- [Episodios de palpitaciones y miedo a morir con estudios normales](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-trastorno-panico.html)
 
 ### Renal
 
@@ -196,6 +204,7 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 
 - [Intoxicación por organofosforados: el antídoto](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-intoxicacion-organofosforados.html)
 - [Mordedura de serpiente con edema y sangrado: qué hacer](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-accidente-ofidico-bothrops.html)
+- [Familia con cefalea y náuseas tras usar un calentador](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-monoxido-carbono.html)
 
 ### Urgencias
 
@@ -213,3 +222,4 @@ Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno cl�
 
 - [Cólico renal: la primera línea de analgesia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-colico-renal-analgesia.html)
 - [Dolor testicular súbito: no perder el tiempo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-torsion-testicular.html)
+- [Chorro débil y nicturia en un hombre de 64 años](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hiperplasia-prostatica.html)
