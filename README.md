@@ -1,2 +1,188 @@
-# tomiris-app
-TOMIRIS simulador clinico
+# TOMIRIS: casos clínicos gratis y simulador para estudiantes de medicina
+
+TOMIRIS es un simulador de pacientes para preparar parciales, ECOE y el examen de residencia. El estudiante atiende un caso, decide, y el paciente evoluciona según lo que hizo. Al final recibe su nota y lo que debe repasar.
+
+- **Abrir TOMIRIS:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/
+- **100 casos clínicos resueltos gratis:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/casos.html
+- **Simulacros gratis de 20 preguntas:** [1](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro.html) · [2](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-2.html) · [3](https://abelmrtbnl2032-sketch.github.io/tomiris-app/simulacro-3.html)
+- **Licencias para academias y preuniversitarios:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/academias.html
+- **English:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/en.html · **Italiano:** https://abelmrtbnl2032-sketch.github.io/tomiris-app/it.html
+
+Cada caso es original, usa datos ficticios y cita la guía clínica en la que se basa. Es material educativo: no reemplaza el juicio clínico ni las guías locales.
+
+## Premium
+
+Todos los pacientes, casos al azar sin límite, repaso de errores y cuaderno clínico por $19.900 COP de por vida (precio de fundador hasta el 30 de diciembre de 2026). Pago en Hotmart con Nequi, PSE, Efecty o tarjeta: https://pay.hotmart.com/D108764744M
+
+## Casos por área
+
+### Cardiología
+
+- [Bradicardia sintomática: el primer medicamento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-bradicardia-sintomatica.html)
+- [Falla cardiaca con fracción de eyección reducida: los 4 pilares](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-falla-cardiaca-fevi-reducida.html)
+- [Fibrilación auricular: cuándo anticoagular y con qué](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-fibrilacion-auricular-anticoagulacion.html)
+- [Infarto con elevación del ST: reperfusión a tiempo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-iam-st-reperfusion.html)
+- [Síncope al hacer ejercicio con soplo sistólico](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-estenosis-aortica-sincope.html)
+- [Taquicardia supraventricular estable: qué hacer y en qué orden](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-taquicardia-supraventricular.html)
+
+### Cirugía
+
+- [Apendicitis aguda: del dolor migratorio a la conducta](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-apendicitis-alvarado.html)
+- [Colecistitis aguda: cuándo operar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-colecistitis-aguda.html)
+
+### Dermatología
+
+- [Prurito nocturno en toda la familia: escabiosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-escabiosis-permetrina.html)
+
+### Diabetes
+
+- [Cetoacidosis diabética con potasio bajo: qué va primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-cetoacidosis-potasio.html)
+- [Cuándo iniciar insulina basal en diabetes tipo 2 y cómo titularla](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-insulina-basal-inicio.html)
+- [Diabetes con enfermedad cardiovascular: qué agregar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diabetes-enfermedad-cardiovascular.html)
+- [Diabetes con enfermedad renal y albuminuria: qué agregar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diabetes-albuminuria-isglt2.html)
+- [Diabetes tipo 2 recién diagnosticada: con qué empezar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diabetes-inicio-metformina.html)
+- [Diabetes tipo 2 recién diagnosticada: qué tamizar desde el primer día](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diabetes-tamizaje-complicaciones.html)
+- [Diagnóstico de diabetes tipo 2: los cortes que preguntan](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diagnostico-diabetes.html)
+- [Hipoglucemia en el paciente consciente: la regla 15/15](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipoglucemia-regla-15.html)
+- [Metformina y función renal: cuándo suspender](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-metformina-funcion-renal.html)
+
+### Dislipidemia
+
+- [Después de un infarto con LDL fuera de meta: qué agregar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-post-infarto-ezetimiba.html)
+- [Dolor muscular con estatina: suspender, cambiar o seguir](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-estatina-dolor-muscular.html)
+- [LDL de 190 mg/dL: qué estatina y por qué](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ldl-190-estatina.html)
+- [Triglicéridos por encima de 1000 mg/dL: cuál es el objetivo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipertrigliceridemia-severa.html)
+
+### Endocrinología
+
+- [Crisis suprarrenal: el medicamento que salva la vida](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-crisis-suprarrenal.html)
+- [Enfermedad de Graves: con qué empezar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-enfermedad-graves-metimazol.html)
+- [Hipercalcemia severa sintomática: qué va primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipercalcemia-severa.html)
+- [Hipotiroidismo en un anciano con enfermedad coronaria: cómo iniciar levotiroxina](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipotiroidismo-cardiopata.html)
+- [Hipotiroidismo primario: cómo iniciar y cuándo controlar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipotiroidismo-levotiroxina.html)
+
+### Gastroenterología
+
+- [Cirrosis con ascitis y fiebre: peritonitis bacteriana espontánea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-peritonitis-bacteriana-espontanea.html)
+- [Encefalopatía hepática: tratamiento de primera línea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-encefalopatia-hepatica.html)
+- [Hemorragia digestiva alta: cuándo transfundir](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hemorragia-digestiva-transfusion.html)
+- [Pancreatitis aguda: ¿hace falta la tomografía para el diagnóstico?](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pancreatitis-diagnostico.html)
+- [Sospecha de enfermedad celíaca: el examen inicial](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-enfermedad-celiaca.html)
+
+### Geriatría
+
+- [Delirium en el adulto mayor hospitalizado: qué hacer primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-delirium-adulto-mayor.html)
+
+### Hematología
+
+- [Anemia macrocítica con parestesias: el déficit que no hay que pasar por alto](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-deficit-b12.html)
+- [Anemia microcítica: el examen que confirma déficit de hierro](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-anemia-ferropenica.html)
+- [Trombosis venosa profunda: diagnóstico y tratamiento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-trombosis-venosa-profunda.html)
+
+### Hipertensión
+
+- [Emergencia hipertensiva: cuánto bajar la presión](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-emergencia-hipertensiva.html)
+- [Hipertensa con enalapril que queda embarazada: qué cambiar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hta-embarazo-enalapril.html)
+- [Hipertensión arterial: cuándo iniciar dos medicamentos](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hta-inicio-tratamiento.html)
+- [Hipertensión con potasio bajo: buscar hiperaldosteronismo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hiperaldosteronismo-primario.html)
+- [Hipertensión resistente: cuál es el cuarto medicamento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hta-resistente-espironolactona.html)
+- [IECA y creatinina: ¿suspender o continuar?](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ieca-creatinina.html)
+- [Presión alta en el consultorio: confirmar con MAPA antes de tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hta-confirmar-mapa.html)
+- [Urgencia hipertensiva: qué hacer sin daño de órgano](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-urgencia-hipertensiva.html)
+
+### Infectología
+
+- [Celulitis no purulenta: a qué germen apuntar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-celulitis-no-purulenta.html)
+- [Cistitis no complicada en mujer: el antibiótico de primera línea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-cistitis-no-complicada.html)
+- [Dengue con signos de alarma: qué hacer y qué evitar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-dengue-signos-alarma.html)
+- [Faringitis: cuándo pensar en estreptococo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-faringitis-centor.html)
+- [Malaria por P. vivax no complicada: tratamiento y cura radical](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-malaria-vivax.html)
+- [Pinchazo con aguja en el hospital: profilaxis contra el VIH](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-profilaxis-postexposicion-vih.html)
+- [Sospecha de meningitis bacteriana: no retrasar el antibiótico](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-meningitis-bacteriana.html)
+- [Sífilis gestacional: no esperar para tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sifilis-gestacional.html)
+- [Tos de más de 15 días: cómo estudiar la tuberculosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-tuberculosis-sintomatico-respiratorio.html)
+
+### Medicina general
+
+- [Lumbalgia aguda sin banderas rojas: imagen sí o no](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-lumbalgia-aguda.html)
+
+### Neumología
+
+- [Asma leve: qué inhalador de rescate recomienda GINA](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-asma-gina-rescate.html)
+- [Crisis asmática moderada en urgencias: lo que no puede faltar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-crisis-asmatica.html)
+- [EPOC estable con disnea: qué broncodilatador iniciar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-epoc-estable-broncodilatadores.html)
+- [Exacerbación de EPOC con esputo purulento: qué tratamiento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-epoc-exacerbacion.html)
+- [Neumonía adquirida en la comunidad: CURB-65 para decidir dónde tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-neumonia-curb65.html)
+- [Sospecha de embolia pulmonar con probabilidad baja: qué pedir primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-tep-wells-dimero.html)
+
+### Neurología
+
+- [ACV isquémico: ventana para trombólisis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-acv-trombolisis-ventana.html)
+- [Cefalea en trueno: el primer examen](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-cefalea-trueno.html)
+- [Convulsión que no para: el primer medicamento](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-estado-epileptico.html)
+
+### Obstetricia
+
+- [Diabetes gestacional: cómo se diagnostica](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-diabetes-gestacional.html)
+- [Embarazo ectópico con inestabilidad: la conducta](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-embarazo-ectopico-roto.html)
+- [Hemorragia posparto por atonía: los primeros minutos](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hemorragia-posparto-atonia.html)
+- [Pielonefritis en el embarazo: dónde y con qué tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-pielonefritis-embarazo.html)
+- [Preeclampsia con criterios de severidad: lo que no puede faltar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-preeclampsia-sulfato-magnesio.html)
+- [Sangrado indoloro en el tercer trimestre: lo que no se debe hacer](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-placenta-previa.html)
+- [Trabajo de parto pretérmino: el medicamento que protege al bebé](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-corticoide-antenatal.html)
+
+### Ortopedia
+
+- [Síndrome compartimental: el dolor que no cuadra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-compartimental.html)
+- [Trauma de tobillo: cuándo pedir radiografía](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-esguince-tobillo-ottawa.html)
+
+### Pediatría
+
+- [Bronquiolitis: qué sirve y qué no](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-bronquiolitis-soporte.html)
+- [Convulsión febril simple: qué estudiar y qué no](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-convulsion-febril-simple.html)
+- [Crup: el corticoide que no puede faltar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-crup-dexametasona.html)
+- [Diarrea con deshidratación moderada: el plan de rehidratación](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-deshidratacion-plan-b.html)
+- [Ictericia neonatal: cuándo iniciar fototerapia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ictericia-neonatal-fototerapia.html)
+- [Infección urinaria febril en el lactante: cómo tomar la muestra](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-itu-febril-lactante.html)
+- [Otitis media aguda: el antibiótico y la dosis](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-otitis-media-aguda.html)
+
+### Psiquiatría
+
+- [Episodio depresivo: qué preguntar y cómo tratar](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-depresion-mayor.html)
+- [Trastorno de ansiedad generalizada: tratamiento de primera línea](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-ansiedad-generalizada.html)
+
+### Renal
+
+- [Enfermedad renal crónica: clasificar con TFGe y albuminuria](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-erc-clasificacion-kdigo.html)
+- [Hiperkalemia con cambios en el electrocardiograma: qué va primero](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hiperkalemia-calcio.html)
+- [Hipokalemia que no corrige: el magnesio que faltaba](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hipokalemia-magnesio.html)
+- [Hiponatremia crónica: cuánto corregir en 24 horas](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-hiponatremia-correccion.html)
+- [Lesión renal aguda prerrenal: cómo reconocerla](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-lesion-renal-prerrenal.html)
+- [Síndrome nefrótico: los criterios que preguntan](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sindrome-nefrotico.html)
+
+### Reumatología
+
+- [Ataque de gota en paciente con alopurinol: ¿suspenderlo?](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-gota-alopurinol.html)
+
+### Toxicología
+
+- [Intoxicación por organofosforados: el antídoto](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-intoxicacion-organofosforados.html)
+- [Mordedura de serpiente con edema y sangrado: qué hacer](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-accidente-ofidico-bothrops.html)
+
+### Urgencias
+
+- [Anafilaxia: el medicamento, la dosis y la vía](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-anafilaxia-adrenalina.html)
+- [Gran quemado: cómo guiar los líquidos](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-quemaduras-reanimacion.html)
+- [Herida sucia y vacunación desconocida: profilaxis antitetánica](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-profilaxis-antitetanica.html)
+- [Intoxicación por acetaminofén: el antídoto y cuándo darlo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-intoxicacion-acetaminofen.html)
+- [Neumotórax a tensión: diagnóstico clínico, acción inmediata](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-neumotorax-tension.html)
+- [Paciente con alcoholismo confuso: qué va antes de la glucosa](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-wernicke-tiamina.html)
+- [Paro cardiaco en fibrilación ventricular: la secuencia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-paro-fibrilacion-ventricular.html)
+- [Sepsis con hipotensión: el paquete de la primera hora](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-sepsis-primera-hora.html)
+
+### Urología
+
+- [Cólico renal: la primera línea de analgesia](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-colico-renal-analgesia.html)
+- [Dolor testicular súbito: no perder el tiempo](https://abelmrtbnl2032-sketch.github.io/tomiris-app/caso-torsion-testicular.html)
+
+Autor: Abel Andrés Martínez Brunal, estudiante de medicina en Medellín.
